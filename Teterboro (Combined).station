@@ -2288,8 +2288,8 @@
     {
       "id": "0c5c7996-9cf2-4980-99ff-5b21853cfea9",
       "ordinal": 2,
-      "name": "ILS 19 - DEP 24",
-      "airportConditions": "ILS RWY 19 APCH IN USE. ARR 19, DEP 24.",
+      "name": "RNAV 19 - DEP 24",
+      "airportConditions": "R-NAV *Y RWY 19 APCH IN USE. ARR 19, DEP 24.",
       "notams": "ALL PILOTS FOLLOW NOISE ABATEMENT PROCEDURES. READBACK HOLD SHORT INSTRUCTIONS.",
       "template": "TEB_ARPT ATIS INFO [ATIS_CODE] [OBS_TIME]. [FULL_WX_STRING]. [ARPT_COND]. [NOTAMS]. [CLOSING].",
       "externalGenerator": {
@@ -2395,11 +2395,6 @@
       "text": "ALL POSITIONS COMBINED ON TWR FREQ 119.5",
       "ordinal": 7,
       "enabled": false
-    },
-    {
-      "text": "TEB DEPS MUST COMPLY WITH ALL ALT RESTRICTIONS AS PUBLISHED",
-      "ordinal": 8,
-      "enabled": true
     }
   ],
   "datisTextReplacements": [],
